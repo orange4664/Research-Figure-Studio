@@ -1,5 +1,7 @@
 # Research Figure Studio
 
+> **本 Fork 的改进计划**：保留交互编辑器和矢量导出引擎，重写绘图提示词与科研插图审美规范，重点改进构图和物理机制的视觉表达，并补充高质量参考图，现有组件库按需使用。
+
 **把论文画成一张能继续修改的框架图。** 交给 Codex 一篇写好的论文，拿到独立 HTML。拖动模块，改一行公式，双击改一个格子，再导出 Python、SVG 和 PDF。
 
 [下载编辑器与示例](https://github.com/mengyangnb/Research-Figure-Studio/releases/latest/download/Research-Figure-Studio-Editor.zip)　·　[只下载 Codex Skill](https://github.com/mengyangnb/Research-Figure-Studio/releases/latest/download/research-figure-studio.zip)　·　[English](docs/English.md)　·　[组件图册](skills/research-figure-studio/references/materials.png)
